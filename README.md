@@ -76,15 +76,15 @@ long-horizon planning with latent world models for aerial manipulation.
 ## 🚀 Projects
 - **[Hierarchical Quadrotor Planning and Decision-Making](https://github.com/p-sarikas/quadrotor-planning-and-decision-making)**
 
-  Implements an autonomous navigation framework for a quadrotor in simulated indoor environments, combining global path planning (Probabilistic Roadmaps and grid-based planning with A*/Dijkstra) and local motion control (PID and Model Predictive Path Integral control). The system enables collision-free multi-goal navigation, online obstacle avoidance, and smooth trajectory execution, evaluated in 2D and 3D simulations using gym-pybullet-drones.
+  A quadrotor that flies through indoor spaces and dodges obstacles it didn't know about. Roadmaps (PRM or grid) with A*/Dijkstra find the path and an MPPI controller follows it, in 2D and 3D simulation.
 
 - **[Imitation Learning for Vision-Based Robot Control](https://github.com/p-sarikas/imitation-learning-robot-control)**
 
-  Imitation learning–based control of a mobile robot using RGB camera input only. Learns a policy that maps visual observations to discrete navigation actions and evaluates performance both offline and in simulation.
+  A mobile robot that learns to drive from human demonstrations, using only camera images. Tested on saved data and live in the simulator.
 
 - **[ROS2 Autonomous Mobile Robot Navigation](https://github.com/p-sarikas/ros2-autonomous-driving-mirte)**
 
-  Implements an autonomous driving system for a simulated mobile robot (Mirte) in ROS 2 (Humble), enabling navigation through a cone-defined track with obstacle avoidance and pedestrian stopping. Combines 3D point-cloud processing (PCL) and 2D vision-based pedestrian detection (OpenCV) to generate safe velocity commands.
+  A simulated robot that drives around a cone track on its own, avoids the cones and stops for people. It uses a depth camera (PCL) and an RGB camera (OpenCV).
 
 - **Multi-Drone Perception**
 
@@ -92,11 +92,11 @@ long-horizon planning with latent world models for aerial manipulation.
 
 - **[NurseArm: Robot Arm for Medication Handover](https://github.com/p-sarikas/nursearm)**
 
-  Robot arm that sorts pills and hands them to a patient, built in one weekend at the EuroTech x HKTE Hackathon in Munich. Voice or text requests go to an AI agent, which picks a skill learned from human demonstrations. I calibrated the arm, set up the cameras and fine-tuned a vision-language-action model (SmolVLA).
+  A robot arm that sorts pills and hands them to a patient, built in one weekend at the EuroTech x HKTE Hackathon in Munich. I calibrated the arm, set up the cameras and fine-tuned a vision-language-action model (SmolVLA) on human demonstrations.
 
 - **[Autonomous Robot Planning with Symbolic AI & Semantic Reasoning](https://github.com/p-sarikas/krr_agent)**
 
-  Implements a hybrid autonomous robot architecture that combines symbolic planning (PDDL, PlanSys2) with a semantic knowledge base (TypeDB) for decision-making in dynamic, partially observable environments. The system enables adaptive task execution through real-time world modeling, semantic inference, and modular multi-stage planning. Evaluated on RoboCup-inspired tasks including object manipulation, semantic tidying, and contextual object retrieval in ROS2/Gazebo simulation.
+  A household robot that tidies rooms, follows house rules and finds a requested book. It combines a planner (PDDL, PlanSys2) with a knowledge base (TypeDB) in ROS2 and Gazebo.
 
 - **Autonomous Greenhouse Robot**
 
@@ -104,16 +104,12 @@ long-horizon planning with latent world models for aerial manipulation.
 
 - **Model Predictive Control for Vehicle Lane-Keeping**
 
-  Develops a constrained Model Predictive Control (MPC) framework for vehicle lane-keeping using a linearized dynamic bicycle model. The controller enforces state and input constraints while optimizing tracking performance, and includes both regulation and offset-free formulations for disturbance rejection. Performance is validated through simulation and benchmarked against LQR, demonstrating improved robustness and constraint satisfaction.
+  A controller that keeps a car in its lane while respecting steering limits and lane boundaries. A second version also rejects road curvature and sensor noise, and both are compared with LQR.
 
 - **Multi-Sensor 3D Pedestrian Detection**
 
-  Developed a detect-then-localize pipeline that combines YOLO-based 2D pedestrian detection with LiDAR and radar data to estimate accurate 3D pedestrian positions in the camera frame.
-The system applies geometric constraints, sensor fusion, and ground-plane backprojection to robustly localize pedestrians under varying distances and scene conditions.
+  Finds pedestrians in 3D at 5–40 m. YOLO finds them in the camera image, then LiDAR, radar and the ground plane give their 3D position.
 
 - **[Simulation of an Electronic Differential for Electric Vehicles](https://github.com/p-sarikas/electronic-differential-ev-simulation)**
 
-  Modeling and simulation of an electronic differential for a lightweight EV using Ackermann steering. Compares DC motor and PMSM-based in-wheel architectures with advanced control (FOC, SVPWM) to evaluate vehicle stability and traction.
-
-  
----
+  A light electric car with one motor for each rear wheel, where the software sets the speed of each wheel in a turn. Compares DC and PMSM motors in MATLAB/Simulink.
