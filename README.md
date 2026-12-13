@@ -78,9 +78,9 @@ long-horizon planning with latent world models for aerial manipulation.
 
   Implements an autonomous navigation framework for a quadrotor in simulated indoor environments, combining global path planning (Probabilistic Roadmaps and grid-based planning with A*/Dijkstra) and local motion control (PID and Model Predictive Path Integral control). The system enables collision-free multi-goal navigation, online obstacle avoidance, and smooth trajectory execution, evaluated in 2D and 3D simulations using gym-pybullet-drones.
 
-- **[NurseArm: Robot Arm for Medication Handover](https://github.com/p-sarikas/nursearm)**
+- **[Autonomous Robot Planning with Symbolic AI & Semantic Reasoning](https://github.com/p-sarikas/krr_agent)**
 
-  Robot arm that sorts pills and hands them to a patient, built in one weekend at the EuroTech x HKTE Hackathon in Munich. Voice or text requests go to an AI agent, which picks a skill learned from human demonstrations. I calibrated the arm, set up the cameras and fine-tuned a vision-language-action model (SmolVLA).
+  Implements a hybrid autonomous robot architecture that combines symbolic planning (PDDL, PlanSys2) with a semantic knowledge base (TypeDB) for decision-making in dynamic, partially observable environments. The system enables adaptive task execution through real-time world modeling, semantic inference, and modular multi-stage planning. Evaluated on RoboCup-inspired tasks including object manipulation, semantic tidying, and contextual object retrieval in ROS2/Gazebo simulation.
 
 - **[Imitation Learning for Vision-Based Robot Control](https://github.com/p-sarikas/imitation-learning-robot-control)**
 
@@ -90,9 +90,9 @@ long-horizon planning with latent world models for aerial manipulation.
 
   Implements an autonomous driving system for a simulated mobile robot (Mirte) in ROS 2 (Humble), enabling navigation through a cone-defined track with obstacle avoidance and pedestrian stopping. Combines 3D point-cloud processing (PCL) and 2D vision-based pedestrian detection (OpenCV) to generate safe velocity commands.
 
-- **[Autonomous Robot Planning with Symbolic AI & Semantic Reasoning](https://github.com/p-sarikas/krr_agent)**
+- **[NurseArm: Robot Arm for Medication Handover](https://github.com/p-sarikas/nursearm)**
 
-  Implements a hybrid autonomous robot architecture that combines symbolic planning (PDDL, PlanSys2) with a semantic knowledge base (TypeDB) for decision-making in dynamic, partially observable environments. The system enables adaptive task execution through real-time world modeling, semantic inference, and modular multi-stage planning. Evaluated on RoboCup-inspired tasks including object manipulation, semantic tidying, and contextual object retrieval in ROS2/Gazebo simulation.
+  Robot arm that sorts pills and hands them to a patient, built in one weekend at the EuroTech x HKTE Hackathon in Munich. Voice or text requests go to an AI agent, which picks a skill learned from human demonstrations. I calibrated the arm, set up the cameras and fine-tuned a vision-language-action model (SmolVLA).
 
 - **Autonomous Greenhouse Robot**
 
