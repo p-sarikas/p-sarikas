@@ -78,7 +78,7 @@ long-horizon planning with latent world models for aerial manipulation.
 
   Implements an autonomous navigation framework for a quadrotor in simulated indoor environments, combining global path planning (Probabilistic Roadmaps and grid-based planning with A*/Dijkstra) and local motion control (PID and Model Predictive Path Integral control). The system enables collision-free multi-goal navigation, online obstacle avoidance, and smooth trajectory execution, evaluated in 2D and 3D simulations using gym-pybullet-drones.
 
-- **[NurseArm: Robot Arm for Medication Handover](https://github.com/Javgilavi/nursearm)**
+- **[NurseArm: Robot Arm for Medication Handover](https://github.com/p-sarikas/nursearm)**
 
   Robot arm that sorts pills and hands them to a patient, built in one weekend at the EuroTech x HKTE Hackathon in Munich. Voice or text requests go to an AI agent, which picks a skill learned from human demonstrations. I calibrated the arm, set up the cameras and fine-tuned a vision-language-action model (SmolVLA).
 
