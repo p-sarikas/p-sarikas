@@ -74,10 +74,6 @@ long-horizon planning with latent world models for aerial manipulation.
 ---
 
 ## 🚀 Projects
-- **Multi-Drone Perception** (Scaled Autonomy)
-
-  Detects, tracks and classifies aerial targets from a fleet of camera drones, onboard and in real time.
-
 - **[Hierarchical Quadrotor Planning and Decision-Making](https://github.com/p-sarikas/quadrotor-planning-and-decision-making)**
 
   Implements an autonomous navigation framework for a quadrotor in simulated indoor environments, combining global path planning (Probabilistic Roadmaps and grid-based planning with A*/Dijkstra) and local motion control (PID and Model Predictive Path Integral control). The system enables collision-free multi-goal navigation, online obstacle avoidance, and smooth trajectory execution, evaluated in 2D and 3D simulations using gym-pybullet-drones.
@@ -89,6 +85,10 @@ long-horizon planning with latent world models for aerial manipulation.
 - **[ROS2 Autonomous Mobile Robot Navigation](https://github.com/p-sarikas/ros2-autonomous-driving-mirte)**
 
   Implements an autonomous driving system for a simulated mobile robot (Mirte) in ROS 2 (Humble), enabling navigation through a cone-defined track with obstacle avoidance and pedestrian stopping. Combines 3D point-cloud processing (PCL) and 2D vision-based pedestrian detection (OpenCV) to generate safe velocity commands.
+
+- **Multi-Drone Perception**
+
+  Live-tested system that detects, tracks and classifies aerial targets from a fleet of camera drones. Runs in real time on onboard hardware and is validated on field data.
 
 - **[NurseArm: Robot Arm for Medication Handover](https://github.com/p-sarikas/nursearm)**
 
