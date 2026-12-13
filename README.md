@@ -82,6 +82,14 @@ long-horizon planning with latent world models for aerial manipulation.
 
   Robot arm that sorts pills and hands them to a patient, built in one weekend at the EuroTech x HKTE Hackathon in Munich. Voice or text requests go to an AI agent, which picks a skill learned from human demonstrations. I calibrated the arm, set up the cameras and fine-tuned a vision-language-action model (SmolVLA).
 
+- **[Imitation Learning for Vision-Based Robot Control](https://github.com/p-sarikas/imitation-learning-robot-control)**
+
+  Imitation learning–based control of a mobile robot using RGB camera input only. Learns a policy that maps visual observations to discrete navigation actions and evaluates performance both offline and in simulation.
+
+- **[ROS2 Autonomous Mobile Robot Navigation](https://github.com/p-sarikas/ros2-autonomous-driving-mirte)**
+
+  Implements an autonomous driving system for a simulated mobile robot (Mirte) in ROS 2 (Humble), enabling navigation through a cone-defined track with obstacle avoidance and pedestrian stopping. Combines 3D point-cloud processing (PCL) and 2D vision-based pedestrian detection (OpenCV) to generate safe velocity commands.
+
 - **[Autonomous Robot Planning with Symbolic AI & Semantic Reasoning](https://github.com/p-sarikas/krr_agent)**
 
   Implements a hybrid autonomous robot architecture that combines symbolic planning (PDDL, PlanSys2) with a semantic knowledge base (TypeDB) for decision-making in dynamic, partially observable environments. The system enables adaptive task execution through real-time world modeling, semantic inference, and modular multi-stage planning. Evaluated on RoboCup-inspired tasks including object manipulation, semantic tidying, and contextual object retrieval in ROS2/Gazebo simulation.
@@ -94,14 +102,6 @@ long-horizon planning with latent world models for aerial manipulation.
 
   Develops a constrained Model Predictive Control (MPC) framework for vehicle lane-keeping using a linearized dynamic bicycle model. The controller enforces state and input constraints while optimizing tracking performance, and includes both regulation and offset-free formulations for disturbance rejection. Performance is validated through simulation and benchmarked against LQR, demonstrating improved robustness and constraint satisfaction.
 
-- **[ROS2 Autonomous Mobile Robot Navigation](https://github.com/p-sarikas/ros2-autonomous-driving-mirte)**
-
-  Implements an autonomous driving system for a simulated mobile robot (Mirte) in ROS 2 (Humble), enabling navigation through a cone-defined track with obstacle avoidance and pedestrian stopping. Combines 3D point-cloud processing (PCL) and 2D vision-based pedestrian detection (OpenCV) to generate safe velocity commands.
-
-- **[Imitation Learning for Vision-Based Robot Control](https://github.com/p-sarikas/imitation-learning-robot-control)**
-
-  Imitation learning–based control of a mobile robot using RGB camera input only. Learns a policy that maps visual observations to discrete navigation actions and evaluates performance both offline and in simulation.
-
 - **Multi-Sensor 3D Pedestrian Detection**
 
   Developed a detect-then-localize pipeline that combines YOLO-based 2D pedestrian detection with LiDAR and radar data to estimate accurate 3D pedestrian positions in the camera frame.
@@ -110,5 +110,6 @@ The system applies geometric constraints, sensor fusion, and ground-plane backpr
 - **[Simulation of an Electronic Differential for Electric Vehicles](https://github.com/p-sarikas/electronic-differential-ev-simulation)**
 
   Modeling and simulation of an electronic differential for a lightweight EV using Ackermann steering. Compares DC motor and PMSM-based in-wheel architectures with advanced control (FOC, SVPWM) to evaluate vehicle stability and traction.
+
   
 ---
